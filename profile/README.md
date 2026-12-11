@@ -8,5 +8,6 @@
 |---|---|---|
 | **[rally](https://github.com/hearth-studio/rally)** | events, RSVPs and reminders. members tap going / maybe / can't, times show in everyone's own time zone. | [invite](https://discord.com/oauth2/authorize?client_id=1579981479738474518) |
 | **[intake](https://github.com/hearth-studio/intake)** | forms and applications. members fill in a pop-up, staff accept or deny with one click. | [invite](https://discord.com/oauth2/authorize?client_id=1580686166703870055) |
+| **[autopost](https://github.com/hearth-studio/autopost)** | scheduled and repeating posts. announcements, reminders and check-ins that go out on time, once or on repeat. | [invite](https://discord.com/oauth2/authorize?client_id=1580794544793067697) |
 
 more on the way.
