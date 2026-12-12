@@ -4,6 +4,20 @@
 
 <p align="center">small discord apps that bring servers together.</p>
 
+## most popular
+
+<img src="https://raw.githubusercontent.com/hearth-studio/rally/main/assets/icon.png" width="72" align="left" alt="rally icon">
+
+**[rally](https://github.com/hearth-studio/rally)**: events, RSVPs and reminders for any server.
+
+post an event with `/event create` and a time like `friday 8pm`. members tap **going / maybe / can't make it**, and everyone sees the time in their own time zone. rally pings everyone going before it starts. it also handles attendance caps with an automatic waitlist and has an add-to-calendar button.
+
+**[add rally to your server](https://discord.com/oauth2/authorize?client_id=1579981479738474518)** · [support server](https://discord.gg/57mvCd2AMS)
+
+<br clear="left">
+
+## all apps
+
 | app | what it does | add it |
 |---|---|---|
 | **[rally](https://github.com/hearth-studio/rally)** | events, RSVPs and reminders. members tap going / maybe / can't, times show in everyone's own time zone. | [invite](https://discord.com/oauth2/authorize?client_id=1579981479738474518) |
